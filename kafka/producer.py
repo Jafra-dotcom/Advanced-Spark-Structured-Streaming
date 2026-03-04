@@ -1,7 +1,7 @@
 import json
 import time
 from kafka import KafkaProducer
-
+#####
 KAFKA_SERVER = "localhost:9092"
 TOPIC = "events"
 

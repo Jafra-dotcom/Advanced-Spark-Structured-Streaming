@@ -18,3 +18,4 @@ event_schema = StructType([
     StructField("temperature", DoubleType(), True),
     StructField("event_time", TimestampType(), True)
 ])
+# ####
