@@ -100,3 +100,4 @@ file_query = windowed_agg.writeStream \
     .start()
 
 spark.streams.awaitAnyTermination()
+#####
